@@ -44,7 +44,7 @@ func main() {
 			Section: "text",
 		},
 		// 窗口标题。
-		Title: "内置组件总览",
+		Title: "go-gui - 内置组件总览",
 		// 尺寸给得宽一点，左边导航加右边组件列表刚好放得下。
 		Width:  1080,
 		Height: 780,
